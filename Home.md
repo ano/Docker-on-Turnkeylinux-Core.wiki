@@ -33,7 +33,15 @@ Here we'll pull in a docker image for use in our Docker Host
 
 #Spin Up a Container
 - In **Images** click on the ***TurnkeyLinux/LAPP-14.1*** image link
-- Click **Deploy Container** to deploy the 
+- Click **Deploy Container** to deploy the container onto the Docker Host, leave the defaults and click RUN. The container will now be available on your Docker Host
+- Click containers to check what containers are running, take note of the ports being mapped. The format is HOST PORT->CONTAINER PORT
+- As an example, To SSH into the container with the port mappings below
+```	
+32797->22
+32796->2375
+32795->12320
+32794->12321
+```
 
 
 
