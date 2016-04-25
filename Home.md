@@ -12,6 +12,7 @@ Speed up the process from development to deployment
 Bring development environment as close as possible with the production environment.
 
 ##What you'll need to do?
+
 -- Connect to a Docker host
 -- Pull in an image from the registry
 -- Spin Up a Container from the image
