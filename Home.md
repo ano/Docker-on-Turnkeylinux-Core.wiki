@@ -13,12 +13,11 @@ Bring development environment as close as possible with the production environme
 
 ##What you'll need to do?
 
--- Connect to a Docker host
--- Pull in an image from the registry
--- Spin Up a Container from the image
--- Spin down a container
--- Use git to pull in a customized container
-
+- Connect to a Docker host
+- Pull in an image from the registry
+- Spin Up a Container from the image
+- Spin down a container
+- Use git to pull in a customized container
 
 #Overview of Workshop
 #Instructions
