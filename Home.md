@@ -15,8 +15,12 @@ Speed up the process from development to deployment
 - Spin down a container
 - Use git to pull in a customized container
 
-##What this'll do?
-Bring development environment as close as possible with the production environment.
+
+# What is Docker?
+
+Docker, contrary to what its logo depicts, is not a maritime whale job agency, but it is a container technology that allows you to easily package and deploy your applications in a fast, secure and efficient manner. Docker wraps up an application with all the necessary libraries and dependencies it needs to run into a neat self contained object known as a container. Containers can be thought of as lightweight virtual machines that are faster and better than traditional VMs; sorry VMware, the truth hurts. 
+
+Thats because these containers ** don't** contain an OS, only the application and the resources needed to run them. All containers that run on a host (the machine on which the docker engine/daemon is installed) use only a single kernel, that of the host. VMs on the other hand require an entire OS installation per VM, and thus a traditional hypervisor runs multiple kernels, one for each VM. This, as you can imagine, is very inefficient.
 
 #Overview of Workshop
 #Instructions
