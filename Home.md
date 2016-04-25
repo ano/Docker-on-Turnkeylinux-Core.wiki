@@ -24,8 +24,17 @@ Bring development environment as close as possible with the production environme
 
 Open up Google Chrome 
 Download and Install Simple Docker UI extension
-Use Simple Docker UI extension to 
-- Connect to Docker Host (http://159.203.224.179:2375)
-- Go to images, search for **TurnkeyLinux/LAPP-14.1**, click on the star to "pull" the image in to your docker host for usage
+Use Simple Docker UI extension to do the following
+
+# Pull in an Image
+Here we'll pull in a docker image for use in our Docker Host
+- Got to **Settings**, put http://159.203.224.179:2375 into the address bar. Click Verify and then Save.
+- Go to **Images**, search for ***TurnkeyLinux/LAPP-14.1***, click on the star to "pull" the image in to your docker host for usage
+
+#Spin Up a Container
+- In **Images** click on the ***TurnkeyLinux/LAPP-14.1*** image link
+- Click **Deploy Container** to deploy the 
+
+
 
 
