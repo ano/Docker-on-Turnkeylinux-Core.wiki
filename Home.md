@@ -42,7 +42,10 @@ Here we'll pull in a docker image for use in our Docker Host
 32795->12320
 32794->12321
 ```
-
+Exercise:
+1. Spin up Another based on the same image
+2. Stop a Container
+3. Remove a Container
 
 
 
