@@ -9,15 +9,14 @@
 Speed up the process from development to deployment
 
 ##How to do this?
-Bring development environment as close as possible with the production environment.
-
-##What you'll need to do?
-
 - Connect to a Docker host
 - Pull in an image from the registry
 - Spin Up a Container from the image
 - Spin down a container
 - Use git to pull in a customized container
+
+##What this'll do?
+Bring development environment as close as possible with the production environment.
 
 #Overview of Workshop
 #Instructions
