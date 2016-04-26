@@ -53,6 +53,7 @@ Here we'll pull in a docker image for use in our Docker Host
 2. Putty into it and run psql -v
 3. Stop a Container
 4. Remove a Container
+5. Remove an Image
 
 #Exercise 2: Create a File in your container
 
