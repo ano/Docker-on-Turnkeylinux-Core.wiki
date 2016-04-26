@@ -65,9 +65,16 @@ Here we'll pull in a docker image from the Docker Registry for use in our Docker
  echo "Hello, my name is YOUR_NAME" | cat > hello.txt
 ```
 ##Extra Exercise
-Take a look at this Docker file based on ***TurnkeyLinux/LAPP-14.1** 
+Take a look at this Docker file based on ***TurnkeyLinux/LAPP-14.1** to see how to build your own docker machines. 
 
 > https://github.com/ano/TurnkeyLinux-LAPP-and-NodeJS/blob/master/Dockerfile
+
+This one just installs NodeJS and cleans up packages after to keep the size down. Most of the code was copied and pasted from other Docker files found on Github. The last line:
+
+```bash
+ENTRYPOINT ["/usr/sbin/start.sh"]
+```
+An entrypoint is the file that will configure a container to run as an executable on the Docker host. For Turnkeylinux containers the default entry point is **/usr/sbin/start.sh**  
 
 #Part 2: Introduction to TurnkeyLinux and TurnkeyHub/AWS
 The Turnkey Linux Virtual Appliance Library is a free open source project which has developed a range of Debian based pre-packaged server software appliances (aka virtual appliances) and is founded by engineers of an Israeli startup.
