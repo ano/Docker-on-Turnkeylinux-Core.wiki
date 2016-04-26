@@ -1,15 +1,10 @@
-#Prerequisites
+#What you'll need
 + Google Chrome + Simple Docker UI extension
 + TKLBAM (S3/AWS) API Key (will be provided)
 + TurnkeyLinux LAPP
++ Putty
 
-#Introduction
-
-## Why do this? 
-1. Speed up the process from development to deployment
-2. Document Server Stack
-
-#What we'll cover:
+## What we'll cover:
 1. An overview of Docker
 2. Pulling an image from the registry
 3. Deploying a **Container** an Image
@@ -19,7 +14,13 @@
 7. A look at a simple Docker file
 8. Proposed usage model
 
-# What is Docker?:
+
+#Introduction
+
+## Why Use Docker? 
+Imagine spinning up a fully functioning IMS server with one command
+
+## What is Docker?:
 Docker, contrary to what its logo depicts, is not a maritime whale job agency, but it is a container technology that allows you to easily package and deploy your applications in a fast, secure and efficient manner. Docker wraps up an application with all the necessary libraries and dependencies it needs to run into a neat self contained object known as a container. Containers can be thought of as lightweight virtual machines that are faster and better than traditional VMs; sorry VMware, the truth hurts. 
 
 Thats because these containers ** don't** contain an OS, only the application and the resources needed to run them. All containers that run on a host (the machine on which the docker engine/daemon is installed) use only a single kernel, that of the host. VMs on the other hand require an entire OS installation per VM, and thus a traditional hypervisor runs multiple kernels, one for each VM. This, as you can imagine, is very inefficient.
