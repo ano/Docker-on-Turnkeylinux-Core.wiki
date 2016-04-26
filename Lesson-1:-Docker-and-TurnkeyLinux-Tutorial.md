@@ -50,7 +50,7 @@ Here we'll pull in a docker image from the Docker Registry for use in our Docker
 
 ## Exercise 1: Playing with Docker
 
-1. Spin up another container based on the same image
+1. Spin up another ***TurnkeyLinux/LAPP-14.1*** container
 2. Putty into it and run psql -v
 3. Stop a Container
 4. Remove a Container
