@@ -26,9 +26,9 @@ Thats because these containers ** don't** contain an OS, only the application an
 
 #Instructions
 
-Open up Google Chrome 
-Download and Install Simple Docker UI extension
-Use Simple Docker UI extension to do the following
+1. Open up Google Chrome 
+2. Go to the Chrome Store and Install the Simple Docker UI Chrome extension
+3. Use Simple Docker UI extension to do the following
 
 # Pull in an Image
 Here we'll pull in a docker image for use in our Docker Host
@@ -47,9 +47,11 @@ Here we'll pull in a docker image for use in our Docker Host
 32794->12321
 ```
 Exercise:
-1. Spin up Another based on the same image
-2. Stop a Container
-3. Remove a Container
+1. Spin up another container based on the same image
+2. Putty into it and run psql -v
+3. Stop a Container
+4. Remove a Container
+
 
 
 
