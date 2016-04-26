@@ -46,11 +46,26 @@ Here we'll pull in a docker image for use in our Docker Host
 32795->12320
 32794->12321
 ```
-Exercise:
+
+#Exercise 1: Playing with Docker
+
 1. Spin up another container based on the same image
 2. Putty into it and run psql -v
 3. Stop a Container
 4. Remove a Container
+
+#Exercise 2: Linking Docker to TurnkeyHub (AWS)
+
+1. Spin up a LAPP container
+2. SSH into it
+3. create a file called hello-world.txt
+
+```bash
+ echo "Hello World" | cat > hello.txt
+```
+
+4. run tklbam-init
+
 
 
 
