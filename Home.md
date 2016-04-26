@@ -5,24 +5,25 @@
 
 #Introduction
 
-## Why do it? 
-Speed up the process from development to deployment
+## Why do this? 
+1. Speed up the process from development to deployment
+2. Document Server Stack
 
-##How to do this?
-- Connect to a Docker host
-- Pull in an image from the registry
-- Spin Up a Container from the image
-- Spin down a container
-- Use git to pull in a customized container
+#What we'll cover:
+1. An overview of Docker
+2. Pulling an image from the registry
+3. Deploying a **Container** an Image
+4. Stopping a container
+5. Deleting a container
+6. Removing an image
+7. A look at a simple Docker file
+8. Proposed usage model
 
-
-# What is Docker?
-
+# What is Docker?:
 Docker, contrary to what its logo depicts, is not a maritime whale job agency, but it is a container technology that allows you to easily package and deploy your applications in a fast, secure and efficient manner. Docker wraps up an application with all the necessary libraries and dependencies it needs to run into a neat self contained object known as a container. Containers can be thought of as lightweight virtual machines that are faster and better than traditional VMs; sorry VMware, the truth hurts. 
 
 Thats because these containers ** don't** contain an OS, only the application and the resources needed to run them. All containers that run on a host (the machine on which the docker engine/daemon is installed) use only a single kernel, that of the host. VMs on the other hand require an entire OS installation per VM, and thus a traditional hypervisor runs multiple kernels, one for each VM. This, as you can imagine, is very inefficient.
 
-#Overview of Workshop
 #Instructions
 
 Open up Google Chrome 
