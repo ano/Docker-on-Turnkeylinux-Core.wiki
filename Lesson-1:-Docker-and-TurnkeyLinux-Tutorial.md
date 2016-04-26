@@ -64,6 +64,11 @@ Here we'll pull in a docker image from the Docker Registry for use in our Docker
 ```bash
  echo "Hello, my name is YOUR_NAME" | cat > hello.txt
 ```
+##Extra Exercise
+Take a look at this Docker file based on ***TurnkeyLinux/LAPP-14.1** 
+
+> https://github.com/ano/TurnkeyLinux-LAPP-and-NodeJS/blob/master/Dockerfile
+
 #Part 2: Introduction to TurnkeyLinux and TurnkeyHub/AWS
 The Turnkey Linux Virtual Appliance Library is a free open source project which has developed a range of Debian based pre-packaged server software appliances (aka virtual appliances) and is founded by engineers of an Israeli startup.
 
