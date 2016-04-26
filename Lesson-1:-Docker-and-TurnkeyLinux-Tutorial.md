@@ -32,7 +32,7 @@ Thats because these containers ** don't** contain an OS, only the application an
 3. Use Simple Docker UI extension to do the following
 
 ## Pull in an Image
-Here we'll pull in a docker image for use in our Docker Host
+Here we'll pull in a docker image from the Docker Registry for use in our Docker Host
 - Got to **Settings**, put http://159.203.224.179:2375 into the address bar. Click Verify and then Save.
 - Go to **Images**, search for ***TurnkeyLinux/LAPP-14.1***, click on the star to "pull" the image in to your docker host for usage
 
