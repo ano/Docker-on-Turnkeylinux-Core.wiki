@@ -15,7 +15,7 @@
 8. Proposed usage model
 
 
-#Introduction
+#Part 1: Introduction to Docker
 
 ## Why Use Docker? 
 Imagine spinning up a fully functioning IMS server with one command
@@ -64,6 +64,25 @@ Here we'll pull in a docker image from the Docker Registry for use in our Docker
 ```bash
  echo "Hello, my name is YOUR_NAME" | cat > hello.txt
 ```
+#Part 2: Introduction to TurnkeyLinux and TurnkeyHub/AWS
+The Turnkey Linux Virtual Appliance Library is a free open source project which has developed a range of Debian based pre-packaged server software appliances (aka virtual appliances) and is founded by engineers of an Israeli startup.
+
+The project currently maintains around 100 virtual appliances, all freely licensed and each a ready-to-use solution optimized for ease of use, with daily automatic security updates and full backup capabilities built in. Each appliance is designed to "just work" with little configuration required. Appliances are optimized for several different virtualization platforms, in addition to two separate builds for installing onto physical media (to non-virtualized hard disk or USB from a hybrid ISO) or onto the Amazon EC2 cloud. They also support Docker, VMWare, Virtualbox, KVM, Promox etc... and have an Amazon Machine Image: provisioned on-demand via TurnKey's "Hub" or the Amazon Elastic Compute Cloud.
+
+##TKLBAM
+For backup and migration they have a powerful tool called TKLBAM. Basic usage is as follows:
+**On Machine A** Backup connect your machine to the hub via your API_KEY
+```bash
+tklbam-init [API_KEY]
+tklbam-backup
+```
+This will create a small backup image with an ID. Note that backups take only the difference from the Base Image, compress this and then send it to the TurnkeyHub (AMAZON S3)
+
+**On Machine B**
+```bash
+tklbam-init [API_KEY]
+tklbam-restore [BACKUP_ID]
+```
 
 ## Exercise 3: Linking Docker Container to TurnkeyHub (AWS)
 
@@ -75,6 +94,8 @@ tklbam-init [API_Key]
 ```bash 
 tklbam-backup
 ``` 
+#Whats next?...Combining TKLBAM and Docker (Lesson 2)
+
 
 
 
