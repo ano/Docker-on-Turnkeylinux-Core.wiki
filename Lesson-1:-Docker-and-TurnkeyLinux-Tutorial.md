@@ -31,12 +31,12 @@ Thats because these containers ** don't** contain an OS, only the application an
 2. Go to the Chrome Store and Install the Simple Docker UI Chrome extension
 3. Use Simple Docker UI extension to do the following
 
-# Pull in an Image
+## Pull in an Image
 Here we'll pull in a docker image for use in our Docker Host
 - Got to **Settings**, put http://159.203.224.179:2375 into the address bar. Click Verify and then Save.
 - Go to **Images**, search for ***TurnkeyLinux/LAPP-14.1***, click on the star to "pull" the image in to your docker host for usage
 
-#Spin Up a Container
+## Spin Up a Container
 - In **Images** click on the ***TurnkeyLinux/LAPP-14.1*** image link
 - Click **Deploy Container** to deploy the container onto the Docker Host, leave the defaults and click RUN. The container will now be available on your Docker Host
 - Click containers to check what containers are running, take note of the ports being mapped. The format is HOST PORT->CONTAINER PORT
@@ -48,7 +48,7 @@ Here we'll pull in a docker image for use in our Docker Host
 32794->12321
 ```
 
-#Exercise 1: Playing with Docker
+## Exercise 1: Playing with Docker
 
 1. Spin up another container based on the same image
 2. Putty into it and run psql -v
@@ -56,7 +56,7 @@ Here we'll pull in a docker image for use in our Docker Host
 4. Remove a Container
 5. Remove an Image
 
-#Exercise 2: Create a File in your container
+## Exercise 2: Create a File in your container
 
 1. Spin up a LAPP container
 2. SSH into it
@@ -65,7 +65,7 @@ Here we'll pull in a docker image for use in our Docker Host
  echo "Hello, my name is YOUR_NAME" | cat > hello.txt
 ```
 
-#Exercise 3: Linking Docker Container to TurnkeyHub (AWS)
+## Exercise 3: Linking Docker Container to TurnkeyHub (AWS)
 
 1. Link your docker image to the TurnkeyHub
 ```bash 
