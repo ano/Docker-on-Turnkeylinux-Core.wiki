@@ -54,17 +54,25 @@ Here we'll pull in a docker image for use in our Docker Host
 3. Stop a Container
 4. Remove a Container
 
-#Exercise 2: Linking Docker to TurnkeyHub (AWS)
+#Exercise 2: Create a File in your container
 
 1. Spin up a LAPP container
 2. SSH into it
 3. create a file called hello-world.txt
-
 ```bash
- echo "Hello World" | cat > hello.txt
+ echo "Hello, my name is YOUR_NAME" | cat > hello.txt
 ```
 
-4. run tklbam-init
+#Exercise 3: Linking Docker Container to TurnkeyHub (AWS)
+
+1. Link your docker image to the TurnkeyHub
+```bash 
+tklbam-init [API_Key]
+```
+2. Backup the image with
+```bash 
+tklbam-backup
+``` 
 
 
 
